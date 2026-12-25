@@ -1,3 +1,5 @@
+> **This paper has moved** to https://github.com/Ruwad-io/papers/tree/main/six-limit-cycles-cubic. This repository is kept as a read-only archive.
+
 # Six limit cycles and no more in a box of planar cubic vector fields
 
 **Sameh Mohamed** — Ruwad, Paris, France — abonur@ruwad.io
